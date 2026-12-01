@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil Pemilihan Umum KAHIMA S1 Sistem Informasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Deep night sky atmosphere & starfield — behind everything -->
+  <div class="sky-atmosphere" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════════ -->
+  <header class="hero" id="hero">
+    <div class="hero__content">
+      <div class="hero__logos">
+        <img src="assets/logo-dinamika.png" alt="Logo Dinamika" class="hero__logo">
+        <img src="assets/logo-prodi.png" alt="Logo Prodi S1 SI" class="hero__logo">
+        <img src="assets/logo-hima.png" alt="Logo HIMA S1 SI" class="hero__logo">
+        <img src="assets/logo-polaris.png" alt="Logo Kabinet POLARIS" class="hero__logo hero__logo--polaris">
+      </div>
+
+      <div class="hero__divider" aria-hidden="true"></div>
+
+      <p class="hero__kicker">Komisi Pemilihan Umum</p>
+      <h1 class="hero__title">Hasil Pemilihan Umum</h1>
+      <p class="hero__title-sub">KAHIMA S1 Sistem Informasi</p>
+      <p class="hero__period">Periode 2027 / 2028</p>
+
+      <div class="hero__meta">
+        <span>XX Desember 2026</span>
+        <span class="hero__dot" aria-hidden="true"></span>
+        <span>XXX Pemilih</span>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════
+       METODE PERHITUNGAN
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="metode">
+    <div class="container">
+      <p class="label reveal">Metode Perhitungan</p>
+      <h2 class="heading reveal">Bagaimana Penilaian Dilakukan?</h2>
+
+      <div class="method reveal">
+        <div class="method__item">
+          <span class="method__pct">80<small>%</small></span>
+          <div class="method__text">
+            <strong>Voting SiCyCa</strong>
+            <p>Suara langsung dari mahasiswa S1 Sistem Informasi melalui platform SiCyCa.</p>
+          </div>
+        </div>
+
+        <div class="method__line" aria-hidden="true"></div>
+
+        <div class="method__item">
+          <span class="method__pct">20<small>%</small></span>
+          <div class="method__text">
+            <strong>Wawancara</strong>
+            <p>Penilaian oleh dewan juri berdasarkan visi, misi, dan program kerja pasangan calon.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="formula reveal">
+        <span class="formula__eq">Nilai Akhir = (Persentase Voting × 0.8) + (Nilai Wawancara × 0.2)</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       DETAIL VOTING
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="voting">
+    <div class="container">
+      <p class="label reveal">Detail Voting</p>
+      <h2 class="heading reveal">Perolehan Suara SiCyCa</h2>
+
+      <!-- Paslon 1 -->
+      <div class="paslon reveal">
+        <div class="paslon__head">
+          <span class="paslon__num">01</span>
+          <h3 class="paslon__name">
+            <span class="pair-member">Nama Calon Ketua&nbsp;1</span>
+            <span class="pair-member">&amp; Nama Calon Wakil&nbsp;1</span>
+          </h3>
+        </div>
+        <div class="paslon__data">
+          <span class="paslon__votes">XXX <small>suara</small></span>
+          <span class="paslon__pct">XX.XX%</span>
+        </div>
+        <div class="bar">
+          <div class="bar__fill" data-width="55"></div>
+        </div>
+      </div>
+
+      <!-- Paslon 2 -->
+      <div class="paslon reveal">
+        <div class="paslon__head">
+          <span class="paslon__num">02</span>
+          <h3 class="paslon__name">
+            <span class="pair-member">Nama Calon Ketua&nbsp;2</span>
+            <span class="pair-member">&amp; Nama Calon Wakil&nbsp;2</span>
+          </h3>
+        </div>
+        <div class="paslon__data">
+          <span class="paslon__votes">XXX <small>suara</small></span>
+          <span class="paslon__pct">XX.XX%</span>
+        </div>
+        <div class="bar">
+          <div class="bar__fill" data-width="45"></div>
+        </div>
+      </div>
+
+      <div class="voting-summary reveal">
+        <div class="voting-summary__item">
+          <span class="voting-summary__num">XXX</span>
+          <span class="voting-summary__label">Total Suara</span>
+        </div>
+        <div class="voting-summary__item">
+          <span class="voting-summary__num">X</span>
+          <span class="voting-summary__label">Tidak Sah</span>
+        </div>
+        <div class="voting-summary__item">
+          <span class="voting-summary__num">XXX</span>
+          <span class="voting-summary__label">Suara Sah</span>
+        </div>
+      </div>
+
+      <a href="https://docs.google.com/spreadsheets/d/PLACEHOLDER" target="_blank" rel="noopener noreferrer" class="sheet-link reveal">
+        Lihat Data Lengkap di Google Sheets ↗
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       DETAIL WAWANCARA
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="wawancara">
+    <div class="container">
+      <p class="label reveal">Detail Wawancara</p>
+      <h2 class="heading reveal">Penilaian Dewan Juri</h2>
+
+      <div class="table-wrap reveal">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>Aspek Penilaian</th>
+              <th>Bobot</th>
+              <th>Paslon 01</th>
+              <th>Paslon 02</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Visi &amp; Misi</td>
+              <td class="center">30%</td>
+              <td class="num">XX</td>
+              <td class="num">XX</td>
+            </tr>
+            <tr>
+              <td>Program Kerja</td>
+              <td class="center">25%</td>
+              <td class="num">XX</td>
+              <td class="num">XX</td>
+            </tr>
+            <tr>
+              <td>Kepemimpinan</td>
+              <td class="center">20%</td>
+              <td class="num">XX</td>
+              <td class="num">XX</td>
+            </tr>
+            <tr>
+              <td>Komunikasi &amp; Presentasi</td>
+              <td class="center">15%</td>
+              <td class="num">XX</td>
+              <td class="num">XX</td>
+            </tr>
+            <tr>
+              <td>Pengetahuan Organisasi</td>
+              <td class="center">10%</td>
+              <td class="num">XX</td>
+              <td class="num">XX</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td><strong>Total Nilai Wawancara</strong></td>
+              <td class="center"><strong>100%</strong></td>
+              <td class="num"><strong>XX.XX</strong></td>
+              <td class="num"><strong>XX.XX</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       KALKULASI AKHIR
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="kalkulasi">
+    <div class="container">
+      <p class="label reveal">Kalkulasi Akhir</p>
+      <h2 class="heading reveal">Rekapitulasi Nilai Final</h2>
+
+      <div class="recap reveal">
+        <!-- Paslon 1 -->
+        <div class="recap__group">
+          <h3 class="recap__title">
+            <span class="recap__n">01</span>
+            <span class="recap__name">
+              <span class="pair-member">Nama Calon Ketua&nbsp;1</span>
+              <span class="pair-member">&amp; Nama Calon Wakil&nbsp;1</span>
+            </span>
+          </h3>
+          <dl class="recap__rows">
+            <div class="recap__row">
+              <dt>Voting SiCyCa (80%)</dt>
+              <dd class="recap__calc">XX.XX% × 0.8</dd>
+              <dd class="recap__val">XX.XX</dd>
+            </div>
+            <div class="recap__row">
+              <dt>Wawancara (20%)</dt>
+              <dd class="recap__calc">XX.XX × 0.2</dd>
+              <dd class="recap__val">XX.XX</dd>
+            </div>
+            <div class="recap__row recap__row--total">
+              <dt>Nilai Akhir</dt>
+              <dd class="recap__calc"></dd>
+              <dd class="recap__val recap__val--accent">XX.XX</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="recap__divider" aria-hidden="true"></div>
+
+        <!-- Paslon 2 -->
+        <div class="recap__group">
+          <h3 class="recap__title">
+            <span class="recap__n">02</span>
+            <span class="recap__name">
+              <span class="pair-member">Nama Calon Ketua&nbsp;2</span>
+              <span class="pair-member">&amp; Nama Calon Wakil&nbsp;2</span>
+            </span>
+          </h3>
+          <dl class="recap__rows">
+            <div class="recap__row">
+              <dt>Voting SiCyCa (80%)</dt>
+              <dd class="recap__calc">XX.XX% × 0.8</dd>
+              <dd class="recap__val">XX.XX</dd>
+            </div>
+            <div class="recap__row">
+              <dt>Wawancara (20%)</dt>
+              <dd class="recap__calc">XX.XX × 0.2</dd>
+              <dd class="recap__val">XX.XX</dd>
+            </div>
+            <div class="recap__row recap__row--total">
+              <dt>Nilai Akhir</dt>
+              <dd class="recap__calc"></dd>
+              <dd class="recap__val recap__val--accent">XX.XX</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PEMENANG
+       ═══════════════════════════════════════════════ -->
+  <section class="section winner" id="pemenang">
+    <div class="container">
+      <div class="winner__star" aria-hidden="true">✦</div>
+
+      <p class="label label--gold reveal">Hasil Akhir</p>
+      <p class="winner__congrats reveal">Selamat Kepada</p>
+
+      <h2 class="winner__name reveal">
+        <span class="pair-member">Nama Calon Ketua Pemenang</span>
+        <span class="pair-member">&amp; Nama Calon Wakil Pemenang</span>
+      </h2>
+
+      <p class="winner__role reveal">
+        Ketua &amp; Wakil Ketua HIMA S1 Sistem Informasi<br>
+        Periode 2027/2028
+      </p>
+
+      <div class="winner__score reveal">
+        <span class="winner__score-label">Nilai Akhir</span>
+        <span class="winner__score-num">XX.XX</span>
+      </div>
+
+      <p class="winner__closing reveal">
+        Semoga dapat mengemban amanah dengan penuh tanggung jawab
+        dan membawa HIMA S1 Sistem Informasi menuju kejayaan.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__logos">
+        <img src="assets/logo-dinamika.png" alt="Logo Dinamika" class="footer__logo">
+        <img src="assets/logo-prodi.png" alt="Logo Prodi S1 Sistem Informasi" class="footer__logo">
+        <img src="assets/logo-hima.png" alt="Logo HIMA S1 SI" class="footer__logo">
+        <img src="assets/logo-polaris.png" alt="Logo Kabinet POLARIS" class="footer__logo footer__logo--polaris">
+      </div>
+      <p class="footer__text">
+        Komisi Pemilihan Umum · HIMA S1 Sistem Informasi · Kabinet POLARIS
+      </p>
+      <p class="footer__copy">&copy; 2026 KPU HIMA S1 SI. Seluruh data bersifat resmi dan terverifikasi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
