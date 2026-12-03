@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hasil Pemilihan Umum KAHIMA S1 Sistem Informasi</title>
+  <title>Laporan Pertanggungjawaban — HIMA S1 Sistem Informasi · Kabinet POLARIS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,6 +14,31 @@
   <!-- Deep night sky atmosphere & starfield — behind everything -->
   <div class="sky-atmosphere" aria-hidden="true"></div>
   <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- ═══════════════════════════════════════════════
+       SUBTLE STICKY TOPBAR NAVIGATION
+       ═══════════════════════════════════════════════ -->
+  <nav class="topnav" id="topnav" aria-label="Navigasi LPJ">
+    <div class="topnav__inner">
+      <a href="#hero" class="topnav__brand">
+        <span class="topnav__star" aria-hidden="true">✦</span>
+        <span>LPJ POLARIS</span>
+      </a>
+      <button type="button" class="topnav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="topnav__links" id="nav-links">
+        <a href="#visi-misi" class="topnav__link">Visi &amp; Misi</a>
+        <a href="#struktur" class="topnav__link">Struktur</a>
+        <a href="#proker-rencana" class="topnav__link">Rencana Proker</a>
+        <a href="#proker-terlaksana" class="topnav__link">Terlaksana</a>
+        <a href="#anggaran" class="topnav__link">Anggaran</a>
+        <a href="#dinamika" class="topnav__link">Dinamika</a>
+        <a href="#capaian" class="topnav__link">Capaian</a>
+      </div>
+    </div>
+  </nav>
 
   <!-- ═══════════════════════════════════════════════
        HERO
@@ -29,15 +54,22 @@
 
       <div class="hero__divider" aria-hidden="true"></div>
 
-      <p class="hero__kicker">Komisi Pemilihan Umum</p>
-      <h1 class="hero__title">Hasil Pemilihan Umum</h1>
-      <p class="hero__title-sub">KAHIMA S1 Sistem Informasi</p>
-      <p class="hero__period">Periode 2027 / 2028</p>
+      <p class="hero__kicker">HIMA S1 Sistem Informasi</p>
+      <h1 class="hero__title">Laporan Pertanggungjawaban</h1>
+      <p class="hero__title-sub">Kabinet POLARIS</p>
+      <p class="hero__period">Periode 2025 / 2026</p>
 
       <div class="hero__meta">
+        <span>Ketua: [Nama Ketua HIMA]</span>
+        <span class="hero__dot" aria-hidden="true"></span>
         <span>XX Desember 2026</span>
         <span class="hero__dot" aria-hidden="true"></span>
-        <span>XXX Pemilih</span>
+        <span>Musyawarah Mahasiswa</span>
+      </div>
+
+      <div class="hero__actions">
+        <a href="#visi-misi" class="btn btn--primary">Telusuri Laporan ↓</a>
+        <button type="button" class="btn btn--ghost" data-open-sk>Salinan SK Pengurus</button>
       </div>
     </div>
 
@@ -48,164 +80,390 @@
 
 
   <!-- ═══════════════════════════════════════════════
-       METODE PERHITUNGAN
+       01 · VISI & MISI
        ═══════════════════════════════════════════════ -->
-  <section class="section" id="metode">
+  <section class="section" id="visi-misi">
     <div class="container">
-      <p class="label reveal">Metode Perhitungan</p>
-      <h2 class="heading reveal">Bagaimana Penilaian Dilakukan?</h2>
+      <p class="label reveal">01 · Arah Gerak</p>
+      <h2 class="heading reveal">Visi &amp; Misi Kepengurusan</h2>
 
-      <div class="method reveal">
-        <div class="method__item">
-          <span class="method__pct">80<small>%</small></span>
-          <div class="method__text">
-            <strong>Voting SiCyCa</strong>
-            <p>Suara langsung dari mahasiswa S1 Sistem Informasi melalui platform SiCyCa.</p>
-          </div>
-        </div>
-
-        <div class="method__line" aria-hidden="true"></div>
-
-        <div class="method__item">
-          <span class="method__pct">20<small>%</small></span>
-          <div class="method__text">
-            <strong>Wawancara</strong>
-            <p>Penilaian oleh dewan juri berdasarkan visi, misi, dan program kerja pasangan calon.</p>
-          </div>
-        </div>
+      <!-- Visi statement -->
+      <div class="vision-block reveal">
+        <span class="vision-block__tag">✦ Visi Utama</span>
+        <blockquote class="vision-block__quote">
+          “[Placeholder Visi — Menjadikan HIMA S1 Sistem Informasi sebagai poros kolaborasi yang adaptif, progresif, dan berdampak nyata bagi pengembangan akademik, karakter, serta solidaritas mahasiswa Sistem Informasi.]”
+        </blockquote>
       </div>
 
-      <div class="formula reveal">
-        <span class="formula__eq">Nilai Akhir = (Persentase Voting × 0.8) + (Nilai Wawancara × 0.2)</span>
+      <!-- Misi list -->
+      <div class="mission-list">
+        <div class="mission-item reveal">
+          <span class="mission-item__num">01</span>
+          <div class="mission-item__body">
+            <h3>Penguatan Tata Kelola &amp; Budaya Kerja</h3>
+            <p>[Placeholder Misi 1 — Membangun sistem administrasi, komunikasi internal, dan pengawasan program kerja yang transparan, terukur, serta akuntabel.]</p>
+          </div>
+        </div>
+
+        <div class="mission-item reveal">
+          <span class="mission-item__num">02</span>
+          <div class="mission-item__body">
+            <h3>Akselerasi Kompetensi Akademik &amp; Riset</h3>
+            <p>[Placeholder Misi 2 — Memfasilitasi wadah peningkatan keterampilan teknologi informasi, riset mahasiswa, dan kesiapan karier di era transformasi digital.]</p>
+          </div>
+        </div>
+
+        <div class="mission-item reveal">
+          <span class="mission-item__num">03</span>
+          <div class="mission-item__body">
+            <h3>Kaderisasi Berkelanjutan &amp; Ruang Aspirasi</h3>
+            <p>[Placeholder Misi 3 — Menyelenggarakan kaderisasi yang inklusif serta menjadi jembatan aspirasi mahasiswa S1 Sistem Informasi dengan program studi.]</p>
+          </div>
+        </div>
+
+        <div class="mission-item reveal">
+          <span class="mission-item__num">04</span>
+          <div class="mission-item__body">
+            <h3>Ekspansi Relasi &amp; Pengabdian Masyarakat</h3>
+            <p>[Placeholder Misi 4 — Memperluas jejaring kemitraan strategis eksternal dan menghadirkan kontribusi sosial berbasis keilmuan Sistem Informasi.]</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
 
   <!-- ═══════════════════════════════════════════════
-       DETAIL VOTING
+       02 · STRUKTUR ORGANISASI & SALINAN SK
        ═══════════════════════════════════════════════ -->
-  <section class="section" id="voting">
+  <section class="section" id="struktur">
     <div class="container">
-      <p class="label reveal">Detail Voting</p>
-      <h2 class="heading reveal">Perolehan Suara SiCyCa</h2>
+      <div class="section-head reveal">
+        <div>
+          <p class="label">02 · Tata Kelola</p>
+          <h2 class="heading heading--tight">Struktur Organisasi</h2>
+        </div>
+        <button type="button" class="btn btn--gold" data-open-sk>
+          <span>Salinan SK Kepengurusan</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+      </div>
 
-      <!-- Paslon 1 -->
-      <div class="paslon reveal">
-        <div class="paslon__head">
-          <span class="paslon__num">01</span>
-          <h3 class="paslon__name">
-            <span class="pair-member">Nama Calon Ketua&nbsp;1</span>
-            <span class="pair-member">&amp; Nama Calon Wakil&nbsp;1</span>
-          </h3>
+      <p class="section-intro reveal">
+        Susunan Badan Pengurus Harian (BPH) dan divisi pelaksana Kabinet POLARIS berdasarkan Surat Keputusan Kepengurusan Periode 2025/2026.
+      </p>
+
+      <!-- Bagan Pimpinan Inti (Editorial, tanpa card) -->
+      <div class="bph-hierarchy reveal">
+        <div class="bph-lead">
+          <div class="bph-lead__item">
+            <span class="bph-role bph-role--gold">Ketua HIMA</span>
+            <strong class="bph-name">[Nama Ketua HIMA]</strong>
+            <span class="bph-nim">NIM. [23XXXXXXXX]</span>
+          </div>
+          <div class="bph-lead__item">
+            <span class="bph-role">Wakil Ketua HIMA</span>
+            <strong class="bph-name">[Nama Wakil Ketua]</strong>
+            <span class="bph-nim">NIM. [23XXXXXXXX]</span>
+          </div>
         </div>
-        <div class="paslon__data">
-          <span class="paslon__votes">XXX <small>suara</small></span>
-          <span class="paslon__pct">XX.XX%</span>
-        </div>
-        <div class="bar">
-          <div class="bar__fill" data-width="55"></div>
+
+        <div class="bph-staff">
+          <div class="bph-staff__item">
+            <span class="bph-role">Sekretaris Umum</span>
+            <strong class="bph-name">[Nama Sekretaris 1]</strong>
+            <span class="bph-nim">NIM. [23XXXXXXXX]</span>
+          </div>
+          <div class="bph-staff__item">
+            <span class="bph-role">Sekretaris II</span>
+            <strong class="bph-name">[Nama Sekretaris 2]</strong>
+            <span class="bph-nim">NIM. [24XXXXXXXX]</span>
+          </div>
+          <div class="bph-staff__item">
+            <span class="bph-role">Bendahara Umum</span>
+            <strong class="bph-name">[Nama Bendahara 1]</strong>
+            <span class="bph-nim">NIM. [23XXXXXXXX]</span>
+          </div>
+          <div class="bph-staff__item">
+            <span class="bph-role">Bendahara II</span>
+            <strong class="bph-name">[Nama Bendahara 2]</strong>
+            <span class="bph-nim">NIM. [24XXXXXXXX]</span>
+          </div>
         </div>
       </div>
 
-      <!-- Paslon 2 -->
-      <div class="paslon reveal">
-        <div class="paslon__head">
-          <span class="paslon__num">02</span>
-          <h3 class="paslon__name">
-            <span class="pair-member">Nama Calon Ketua&nbsp;2</span>
-            <span class="pair-member">&amp; Nama Calon Wakil&nbsp;2</span>
-          </h3>
+      <!-- Divisi / Departemen -->
+      <div class="division-list reveal">
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 01</span>
+            <h3 class="division-row__title">Pengembangan Sumber Daya Mahasiswa (PSDM)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv PSDM]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 1] · [Nama Staff 2]</dd>
+            </div>
+            <div class="division-roster__item division-roster__item--note">
+              <dt>Mengundurkan Diri*</dt>
+              <dd>[Nama Mahasiswa 1]</dd>
+            </div>
+          </dl>
         </div>
-        <div class="paslon__data">
-          <span class="paslon__votes">XXX <small>suara</small></span>
-          <span class="paslon__pct">XX.XX%</span>
+
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 02</span>
+            <h3 class="division-row__title">Riset, Keilmuan &amp; Teknologi (Ristek)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv Ristek]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 3] · [Nama Staff 4] · [Nama Staff 5]</dd>
+            </div>
+          </dl>
         </div>
-        <div class="bar">
-          <div class="bar__fill" data-width="45"></div>
+
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 03</span>
+            <h3 class="division-row__title">Komunikasi &amp; Informasi (Kominfo)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv Kominfo]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 6] · [Nama Staff 7]</dd>
+            </div>
+            <div class="division-roster__item division-roster__item--note">
+              <dt>Mengundurkan Diri*</dt>
+              <dd>[Nama Mahasiswa 2]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 04</span>
+            <h3 class="division-row__title">Hubungan Masyarakat &amp; Eksternal (Humas)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv Humas]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 8] · [Nama Staff 9] · [Nama Staff 10]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 05</span>
+            <h3 class="division-row__title">Kewirausahaan &amp; Dana Usaha (KWU)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv KWU]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 11] · [Nama Staff 12] · [Nama Staff 13]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="division-row">
+          <div class="division-row__head">
+            <span class="division-row__code">DIV · 06</span>
+            <h3 class="division-row__title">Pengabdian Masyarakat &amp; Sosial (Pengmas)</h3>
+          </div>
+          <dl class="division-roster">
+            <div class="division-roster__item">
+              <dt>Kepala Divisi</dt>
+              <dd><strong>[Nama Kadiv Pengmas]</strong></dd>
+            </div>
+            <div class="division-roster__item">
+              <dt>Staf Aktif</dt>
+              <dd>[Nama Staff 14] · [Nama Staff 15]</dd>
+            </div>
+          </dl>
         </div>
       </div>
 
-      <div class="voting-summary reveal">
-        <div class="voting-summary__item">
-          <span class="voting-summary__num">XXX</span>
-          <span class="voting-summary__label">Total Suara</span>
-        </div>
-        <div class="voting-summary__item">
-          <span class="voting-summary__num">X</span>
-          <span class="voting-summary__label">Tidak Sah</span>
-        </div>
-        <div class="voting-summary__item">
-          <span class="voting-summary__num">XXX</span>
-          <span class="voting-summary__label">Suara Sah</span>
-        </div>
-      </div>
-
-      <a href="https://docs.google.com/spreadsheets/d/PLACEHOLDER" target="_blank" rel="noopener noreferrer" class="sheet-link reveal">
-        Lihat Data Lengkap di Google Sheets ↗
-      </a>
+      <p class="section-footnote reveal">
+        * Perubahan status kepengurusan (2 anggota mengundurkan diri) dirinci pada bagian <a href="#dinamika">Dinamika Kepengurusan</a>.
+      </p>
     </div>
   </section>
 
 
   <!-- ═══════════════════════════════════════════════
-       DETAIL WAWANCARA
+       03 · PROKER YANG DIRENCANAKAN
        ═══════════════════════════════════════════════ -->
-  <section class="section" id="wawancara">
+  <section class="section" id="proker-rencana">
     <div class="container">
-      <p class="label reveal">Detail Wawancara</p>
-      <h2 class="heading reveal">Penilaian Dewan Juri</h2>
+      <p class="label reveal">03 · Perencanaan</p>
+      <h2 class="heading reveal">Program Kerja yang Direncanakan</h2>
+
+      <!-- Summary metric strip -->
+      <div class="metric-strip reveal">
+        <div class="metric-strip__item">
+          <span class="metric-strip__num">10</span>
+          <span class="metric-strip__label">Total Direncanakan</span>
+        </div>
+        <div class="metric-strip__item">
+          <span class="metric-strip__num metric-strip__num--accent">9</span>
+          <span class="metric-strip__label">Terlaksana</span>
+        </div>
+        <div class="metric-strip__item">
+          <span class="metric-strip__num metric-strip__num--gold">1</span>
+          <span class="metric-strip__label">Tidak Terlaksana</span>
+        </div>
+        <div class="metric-strip__item">
+          <span class="metric-strip__num">90%</span>
+          <span class="metric-strip__label">Tingkat Realisasi</span>
+        </div>
+      </div>
+
+      <!-- Filter pills -->
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter Program Kerja Direncanakan">
+        <button type="button" class="filter-pill is-active" data-proker-filter="all">Semua (10)</button>
+        <button type="button" class="filter-pill" data-proker-filter="PSDM">PSDM</button>
+        <button type="button" class="filter-pill" data-proker-filter="Ristek">Ristek</button>
+        <button type="button" class="filter-pill" data-proker-filter="Kominfo">Kominfo</button>
+        <button type="button" class="filter-pill" data-proker-filter="Humas">Humas</button>
+        <button type="button" class="filter-pill" data-proker-filter="KWU">KWU</button>
+        <button type="button" class="filter-pill" data-proker-filter="Pengmas">Pengmas</button>
+      </div>
 
       <div class="table-wrap reveal">
-        <table class="tbl">
+        <table class="tbl tbl--responsive" id="planned-proker-table">
           <thead>
             <tr>
-              <th>Aspek Penilaian</th>
-              <th>Bobot</th>
-              <th>Paslon 01</th>
-              <th>Paslon 02</th>
+              <th>No</th>
+              <th>Program Kerja</th>
+              <th>Divisi</th>
+              <th>Target Waktu</th>
+              <th>Status</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td>Visi &amp; Misi</td>
-              <td class="center">30%</td>
-              <td class="num">XX</td>
-              <td class="num">XX</td>
+            <tr data-div="PSDM">
+              <td class="num" data-label="No">01</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 01 — e.g., LKMM &amp; Kaderisasi SI]</strong>
+                <span class="tbl-sub">Pembekalan dasar kepemimpinan bagi mahasiswa baru angkatan 2025/2026.</span>
+              </td>
+              <td data-label="Divisi">PSDM</td>
+              <td class="nowrap" data-label="Target Waktu">Februari 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
             </tr>
-            <tr>
-              <td>Program Kerja</td>
-              <td class="center">25%</td>
-              <td class="num">XX</td>
-              <td class="num">XX</td>
+            <tr data-div="Ristek">
+              <td class="num" data-label="No">02</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 02 — e.g., Workshop Full-Stack &amp; Cloud]</strong>
+                <span class="tbl-sub">Pelatihan teknis pengembangan aplikasi web dan deployment modern.</span>
+              </td>
+              <td data-label="Divisi">Ristek</td>
+              <td class="nowrap" data-label="Target Waktu">April 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
             </tr>
-            <tr>
-              <td>Kepemimpinan</td>
-              <td class="center">20%</td>
-              <td class="num">XX</td>
-              <td class="num">XX</td>
+            <tr data-div="Humas">
+              <td class="num" data-label="No">03</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 03 — e.g., Studi Banding HIMA Nasional]</strong>
+                <span class="tbl-sub">Pertukaran gagasan tata kelola organisasi bersama HIMA kampus mitra.</span>
+              </td>
+              <td data-label="Divisi">Humas</td>
+              <td class="nowrap" data-label="Target Waktu">Mei 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
             </tr>
-            <tr>
-              <td>Komunikasi &amp; Presentasi</td>
-              <td class="center">15%</td>
-              <td class="num">XX</td>
-              <td class="num">XX</td>
+            <tr data-div="Kominfo">
+              <td class="num" data-label="No">04</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 04 — e.g., Rebranding Portal &amp; Majalah SI]</strong>
+                <span class="tbl-sub">Publikasi buletin digital prodi dan pembaruan identitas media sosial.</span>
+              </td>
+              <td data-label="Divisi">Kominfo</td>
+              <td class="nowrap" data-label="Target Waktu">Mei 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
             </tr>
-            <tr>
-              <td>Pengetahuan Organisasi</td>
-              <td class="center">10%</td>
-              <td class="num">XX</td>
-              <td class="num">XX</td>
+            <tr data-div="KWU">
+              <td class="num" data-label="No">05</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 05 — e.g., SI Merch &amp; Technopreneur Fair]</strong>
+                <span class="tbl-sub">Pengadaan merchandise resmi dan bazar kewirausahaan mahasiswa.</span>
+              </td>
+              <td data-label="Divisi">KWU</td>
+              <td class="nowrap" data-label="Target Waktu">Juni 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
+            </tr>
+            <tr data-div="Ristek">
+              <td class="num" data-label="No">06</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 06 — e.g., Seminar Nasional Sistem Informasi]</strong>
+                <span class="tbl-sub">Forum ilmiah nasional bertema kecerdasan buatan dan tata kelola data.</span>
+              </td>
+              <td data-label="Divisi">Ristek</td>
+              <td class="nowrap" data-label="Target Waktu">Agustus 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
+            </tr>
+            <tr data-div="PSDM">
+              <td class="num" data-label="No">07</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 07 — e.g., Upgrading &amp; Raker Tengah Periode]</strong>
+                <span class="tbl-sub">Evaluasi kinerja semester pertama dan penguatan soliditas pengurus.</span>
+              </td>
+              <td data-label="Divisi">PSDM</td>
+              <td class="nowrap" data-label="Target Waktu">Agustus 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
+            </tr>
+            <tr data-div="Pengmas">
+              <td class="num" data-label="No">08</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 08 — e.g., SI Mengajar &amp; Literasi Digital]</strong>
+                <span class="tbl-sub">Pelatihan literasi keamanan digital bagi siswa sekolah menengah mitra.</span>
+              </td>
+              <td data-label="Divisi">Pengmas</td>
+              <td class="nowrap" data-label="Target Waktu">September 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
+            </tr>
+            <tr data-div="Humas">
+              <td class="num" data-label="No">09</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 09 — e.g., Company Visit Tech Industry]</strong>
+                <span class="tbl-sub">Kunjungan industri ke perusahaan teknologi untuk wawasan karier mahasiswa.</span>
+              </td>
+              <td data-label="Divisi">Humas</td>
+              <td class="nowrap" data-label="Target Waktu">Oktober 2026</td>
+              <td data-label="Status"><span class="status-text status-text--pending">— Tidak Terlaksana</span></td>
+            </tr>
+            <tr data-div="Kominfo">
+              <td class="num" data-label="No">10</td>
+              <td data-label="Program Kerja">
+                <strong>[Nama Proker 10 — e.g., Dies Natalis &amp; Malam Puncak SI]</strong>
+                <span class="tbl-sub">Perayaan hari jadi program studi dan malam apresiasi karya mahasiswa.</span>
+              </td>
+              <td data-label="Divisi">Kominfo</td>
+              <td class="nowrap" data-label="Target Waktu">November 2026</td>
+              <td data-label="Status"><span class="status-text status-text--done">✦ Terlaksana</span></td>
             </tr>
           </tbody>
-          <tfoot>
-            <tr>
-              <td><strong>Total Nilai Wawancara</strong></td>
-              <td class="center"><strong>100%</strong></td>
-              <td class="num"><strong>XX.XX</strong></td>
-              <td class="num"><strong>XX.XX</strong></td>
-            </tr>
-          </tfoot>
         </table>
       </div>
     </div>
@@ -213,105 +471,614 @@
 
 
   <!-- ═══════════════════════════════════════════════
-       KALKULASI AKHIR
+       04 · PROKER YANG TERLAKSANA & DOKUMENTASI
        ═══════════════════════════════════════════════ -->
-  <section class="section" id="kalkulasi">
+  <section class="section" id="proker-terlaksana">
     <div class="container">
-      <p class="label reveal">Kalkulasi Akhir</p>
-      <h2 class="heading reveal">Rekapitulasi Nilai Final</h2>
+      <p class="label reveal">04 · Realisasi Kegiatan</p>
+      <h2 class="heading reveal">Proker Terlaksana &amp; Dokumentasi</h2>
 
-      <div class="recap reveal">
-        <!-- Paslon 1 -->
-        <div class="recap__group">
-          <h3 class="recap__title">
-            <span class="recap__n">01</span>
-            <span class="recap__name">
-              <span class="pair-member">Nama Calon Ketua&nbsp;1</span>
-              <span class="pair-member">&amp; Nama Calon Wakil&nbsp;1</span>
-            </span>
-          </h3>
-          <dl class="recap__rows">
-            <div class="recap__row">
-              <dt>Voting SiCyCa (80%)</dt>
-              <dd class="recap__calc">XX.XX% × 0.8</dd>
-              <dd class="recap__val">XX.XX</dd>
+      <div class="executed-list">
+        <!-- Proker Terlaksana 1 -->
+        <article class="executed-item reveal">
+          <div class="executed-item__head">
+            <span class="executed-item__num">01</span>
+            <div class="executed-item__titles">
+              <span class="executed-item__meta">PSDM · XX Februari 2026 · Gedung Auditorium</span>
+              <h3 class="executed-item__title">[Nama Proker 01 — LKMM &amp; Kaderisasi SI]</h3>
             </div>
-            <div class="recap__row">
-              <dt>Wawancara (20%)</dt>
-              <dd class="recap__calc">XX.XX × 0.2</dd>
-              <dd class="recap__val">XX.XX</dd>
+          </div>
+          <p class="executed-item__desc">
+            [Placeholder deskripsi pelaksanaan — Diikuti oleh 120 mahasiswa baru S1 Sistem Informasi dengan tingkat kepuasan peserta 94%. Fokus pada manajemen organisasi dan pengenalan budaya kampus.]
+          </p>
+          <div class="executed-item__stats">
+            <span>Peserta: <strong>120 Mhs</strong></span>
+            <span>Realisasi Dana: <strong>Rp 3.250.000</strong></span>
+            <span>Status: <strong>100% Sesuai Target</strong></span>
+          </div>
+          <div class="doc-strip">
+            <button type="button" class="doc-thumb" data-doc-index="0" data-slide="0" aria-label="Lihat dokumentasi 1 Proker 01">
+              <span class="doc-thumb__visual doc-thumb__visual--1">
+                <span class="doc-thumb__badge">FOTO 01</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Pembukaan Acara]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="0" data-slide="1" aria-label="Lihat dokumentasi 2 Proker 01">
+              <span class="doc-thumb__visual doc-thumb__visual--2">
+                <span class="doc-thumb__badge">FOTO 02</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Sesi Materi]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="0" data-slide="2" aria-label="Lihat dokumentasi 3 Proker 01">
+              <span class="doc-thumb__visual doc-thumb__visual--3">
+                <span class="doc-thumb__badge">FOTO 03</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Penutupan &amp; Panitia]</span>
+              </span>
+            </button>
+          </div>
+          <div class="executed-item__actions">
+            <button type="button" class="sheet-link sheet-link--btn" data-doc-index="0" data-slide="0">
+              Buka Galeri Dokumentasi ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- Proker Terlaksana 2 -->
+        <article class="executed-item reveal">
+          <div class="executed-item__head">
+            <span class="executed-item__num">02</span>
+            <div class="executed-item__titles">
+              <span class="executed-item__meta">Ristek · XX April 2026 · Lab Komputer Terpadu</span>
+              <h3 class="executed-item__title">[Nama Proker 02 — Workshop Full-Stack &amp; Cloud]</h3>
             </div>
-            <div class="recap__row recap__row--total">
-              <dt>Nilai Akhir</dt>
-              <dd class="recap__calc"></dd>
-              <dd class="recap__val recap__val--accent">XX.XX</dd>
+          </div>
+          <p class="executed-item__desc">
+            [Placeholder deskripsi pelaksanaan — Pelatihan intensif 2 hari bersama praktisi industri. Peserta menghasilkan proyek mini aplikasi web yang dipresentasikan pada sesi demo day.]
+          </p>
+          <div class="executed-item__stats">
+            <span>Peserta: <strong>85 Mhs</strong></span>
+            <span>Realisasi Dana: <strong>Rp 2.150.000</strong></span>
+            <span>Output: <strong>18 Mini Project</strong></span>
+          </div>
+          <div class="doc-strip">
+            <button type="button" class="doc-thumb" data-doc-index="1" data-slide="0" aria-label="Lihat dokumentasi 1 Proker 02">
+              <span class="doc-thumb__visual doc-thumb__visual--2">
+                <span class="doc-thumb__badge">FOTO 01</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Praktik Lab]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="1" data-slide="1" aria-label="Lihat dokumentasi 2 Proker 02">
+              <span class="doc-thumb__visual doc-thumb__visual--3">
+                <span class="doc-thumb__badge">FOTO 02</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Pemateri Industri]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="1" data-slide="2" aria-label="Lihat dokumentasi 3 Proker 02">
+              <span class="doc-thumb__visual doc-thumb__visual--1">
+                <span class="doc-thumb__badge">FOTO 03</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Demo Proyek]</span>
+              </span>
+            </button>
+          </div>
+          <div class="executed-item__actions">
+            <button type="button" class="sheet-link sheet-link--btn" data-doc-index="1" data-slide="0">
+              Buka Galeri Dokumentasi ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- Proker Terlaksana 3 -->
+        <article class="executed-item reveal">
+          <div class="executed-item__head">
+            <span class="executed-item__num">03</span>
+            <div class="executed-item__titles">
+              <span class="executed-item__meta">Ristek · XX Agustus 2026 · Aula Fakultas &amp; Hybrid</span>
+              <h3 class="executed-item__title">[Nama Proker 06 — Seminar Nasional Sistem Informasi]</h3>
+            </div>
+          </div>
+          <p class="executed-item__desc">
+            [Placeholder deskripsi pelaksanaan — Seminar nasional yang menghadirkan 2 pembicara kunci dari sektor teknologi dan akademisi dengan peserta lintas universitas.]
+          </p>
+          <div class="executed-item__stats">
+            <span>Peserta: <strong>240 Peserta</strong></span>
+            <span>Realisasi Dana: <strong>Rp 3.850.000</strong></span>
+            <span>Jangkauan: <strong>12 Kampus</strong></span>
+          </div>
+          <div class="doc-strip">
+            <button type="button" class="doc-thumb" data-doc-index="2" data-slide="0" aria-label="Lihat dokumentasi 1 Proker 03">
+              <span class="doc-thumb__visual doc-thumb__visual--3">
+                <span class="doc-thumb__badge">FOTO 01</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Keynote Speaker]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="2" data-slide="1" aria-label="Lihat dokumentasi 2 Proker 03">
+              <span class="doc-thumb__visual doc-thumb__visual--1">
+                <span class="doc-thumb__badge">FOTO 02</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Antusiasme Peserta]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="2" data-slide="2" aria-label="Lihat dokumentasi 3 Proker 03">
+              <span class="doc-thumb__visual doc-thumb__visual--2">
+                <span class="doc-thumb__badge">FOTO 03</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Penyerahan Plakat]</span>
+              </span>
+            </button>
+          </div>
+          <div class="executed-item__actions">
+            <button type="button" class="sheet-link sheet-link--btn" data-doc-index="2" data-slide="0">
+              Buka Galeri Dokumentasi ↗
+            </button>
+          </div>
+        </article>
+
+        <!-- Proker Terlaksana 4 -->
+        <article class="executed-item reveal">
+          <div class="executed-item__head">
+            <span class="executed-item__num">04</span>
+            <div class="executed-item__titles">
+              <span class="executed-item__meta">Pengmas · XX September 2026 · SMA/SMK Mitra</span>
+              <h3 class="executed-item__title">[Nama Proker 08 — SI Mengajar &amp; Literasi Digital]</h3>
+            </div>
+          </div>
+          <p class="executed-item__desc">
+            [Placeholder deskripsi pelaksanaan — Pengabdian kepada masyarakat berupa edukasi keamanan siber dasar, etika media sosial, dan pengenalan logika pemrograman bagi pelajar.]
+          </p>
+          <div class="executed-item__stats">
+            <span>Penerima Manfaat: <strong>95 Siswa</strong></span>
+            <span>Realisasi Dana: <strong>Rp 1.800.000</strong></span>
+            <span>Relawan: <strong>22 Pengurus</strong></span>
+          </div>
+          <div class="doc-strip">
+            <button type="button" class="doc-thumb" data-doc-index="3" data-slide="0" aria-label="Lihat dokumentasi 1 Proker 04">
+              <span class="doc-thumb__visual doc-thumb__visual--1">
+                <span class="doc-thumb__badge">FOTO 01</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Penyuluhan Kelas]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="3" data-slide="1" aria-label="Lihat dokumentasi 2 Proker 04">
+              <span class="doc-thumb__visual doc-thumb__visual--2">
+                <span class="doc-thumb__badge">FOTO 02</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Pendampingan Siswa]</span>
+              </span>
+            </button>
+            <button type="button" class="doc-thumb" data-doc-index="3" data-slide="2" aria-label="Lihat dokumentasi 3 Proker 04">
+              <span class="doc-thumb__visual doc-thumb__visual--3">
+                <span class="doc-thumb__badge">FOTO 03</span>
+                <span class="doc-thumb__placeholder">[Placeholder Foto Bersama Sekolah Mitra]</span>
+              </span>
+            </button>
+          </div>
+          <div class="executed-item__actions">
+            <button type="button" class="sheet-link sheet-link--btn" data-doc-index="3" data-slide="0">
+              Buka Galeri Dokumentasi ↗
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <a href="https://drive.google.com/drive/folders/PLACEHOLDER" target="_blank" rel="noopener noreferrer" class="sheet-link reveal">
+        Arsip Lengkap Dokumentasi &amp; LPJ Setiap Proker (Google Drive) ↗
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       05 · REALISASI ANGGARAN (DANA PRODI & KAS INTERNAL)
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="anggaran">
+    <div class="container">
+      <p class="label reveal">05 · Transparansi Keuangan</p>
+      <h2 class="heading reveal">Realisasi Anggaran &amp; Kas Internal</h2>
+
+      <!-- Ringkasan Angka Utama -->
+      <div class="finance-overview reveal">
+        <div class="finance-col">
+          <span class="finance-col__tag">Dana Program Studi</span>
+          <div class="finance-col__main">
+            <span class="finance-col__amount">Rp 13.800.000</span>
+            <span class="finance-col__sub">terpakai dari pagu <strong>Rp 15.000.000</strong></span>
+          </div>
+          <div class="bar bar--flush">
+            <div class="bar__fill" data-width="92"></div>
+          </div>
+          <div class="finance-col__foot">
+            <span>Serapan: <strong>92.0%</strong></span>
+            <span>Sisa / Dikembalikan: <strong>Rp 1.200.000</strong></span>
+          </div>
+        </div>
+
+        <div class="method__line" aria-hidden="true"></div>
+
+        <div class="finance-col">
+          <span class="finance-col__tag finance-col__tag--gold">Kas Internal Pengurus</span>
+          <div class="finance-col__main">
+            <span class="finance-col__amount">Rp 1.450.000</span>
+            <span class="finance-col__sub">saldo akhir dari total masuk <strong>Rp 6.400.000</strong></span>
+          </div>
+          <div class="bar bar--flush">
+            <div class="bar__fill bar__fill--gold" data-width="77.3"></div>
+          </div>
+          <div class="finance-col__foot">
+            <span>Total Pemasukan: <strong>Rp 6.400.000</strong></span>
+            <span>Total Keluar: <strong>Rp 4.950.000</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Grid -->
+      <div class="charts-grid reveal">
+        <!-- Chart 1: Dana Prodi vs Terpakai -->
+        <div class="chart-panel">
+          <div class="chart-panel__head">
+            <div>
+              <h3 class="chart-panel__title">Serapan Dana Prodi per Pos Kegiatan</h3>
+              <p class="chart-panel__desc">Perbandingan pagu anggaran yang disetujui dengan dana yang habis digunakan.</p>
+            </div>
+            <div class="chart-legend">
+              <span class="chart-legend__item"><i class="dot dot--dim"></i> Pagu Prodi</span>
+              <span class="chart-legend__item"><i class="dot dot--accent"></i> Habis Digunakan</span>
+            </div>
+          </div>
+          <div class="chart-stage" id="chart-prodi" aria-label="Grafik serapan dana prodi"></div>
+        </div>
+
+        <!-- Chart 2: Arus Kas Internal Pengurus -->
+        <div class="chart-panel">
+          <div class="chart-panel__head">
+            <div>
+              <h3 class="chart-panel__title">Arus Kas Internal Pengurus</h3>
+              <p class="chart-panel__desc">Pemasukan (iuran &amp; danus), pengeluaran operasional, serta tren saldo bulanan.</p>
+            </div>
+            <div class="chart-legend">
+              <span class="chart-legend__item"><i class="dot dot--accent"></i> Pemasukan</span>
+              <span class="chart-legend__item"><i class="dot dot--rose"></i> Pengeluaran</span>
+              <span class="chart-legend__item"><i class="dot dot--gold"></i> Saldo Kumulatif</span>
+            </div>
+          </div>
+          <div class="chart-stage" id="chart-kas" aria-label="Grafik arus kas internal pengurus"></div>
+        </div>
+      </div>
+
+      <!-- Tabel Rincian Keuangan (Tabs) -->
+      <div class="finance-tabs reveal">
+        <div class="filter-bar" role="tablist" aria-label="Rincian Anggaran">
+          <button type="button" class="filter-pill is-active" data-finance-tab="prodi" role="tab" aria-selected="true">Rincian Dana Prodi</button>
+          <button type="button" class="filter-pill" data-finance-tab="kas" role="tab" aria-selected="false">Rincian Kas Internal Pengurus</button>
+        </div>
+
+        <!-- Tab 1: Dana Prodi -->
+        <div class="finance-pane is-active" id="pane-prodi">
+          <div class="table-wrap">
+            <table class="tbl tbl--responsive">
+              <thead>
+                <tr>
+                  <th>Pos / Program Kerja</th>
+                  <th class="right">Dana Prodi</th>
+                  <th class="right">Terpakai</th>
+                  <th class="right">Sisa</th>
+                  <th class="center">Serapan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Pos / Program Kerja">[Proker 01 — LKMM &amp; Kaderisasi]</td>
+                  <td class="num right" data-label="Dana Prodi">Rp 3.500.000</td>
+                  <td class="num right" data-label="Terpakai">Rp 3.250.000</td>
+                  <td class="num right" data-label="Sisa">Rp 250.000</td>
+                  <td class="center" data-label="Serapan">92.9%</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos / Program Kerja">[Proker 02 — Workshop &amp; Pelatihan]</td>
+                  <td class="num right" data-label="Dana Prodi">Rp 2.500.000</td>
+                  <td class="num right" data-label="Terpakai">Rp 2.150.000</td>
+                  <td class="num right" data-label="Sisa">Rp 350.000</td>
+                  <td class="center" data-label="Serapan">86.0%</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos / Program Kerja">[Proker 06 — Seminar Nasional SI]</td>
+                  <td class="num right" data-label="Dana Prodi">Rp 4.000.000</td>
+                  <td class="num right" data-label="Terpakai">Rp 3.850.000</td>
+                  <td class="num right" data-label="Sisa">Rp 150.000</td>
+                  <td class="center" data-label="Serapan">96.3%</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos / Program Kerja">[Proker 08 — Pengmas &amp; Literasi]</td>
+                  <td class="num right" data-label="Dana Prodi">Rp 2.000.000</td>
+                  <td class="num right" data-label="Terpakai">Rp 1.800.000</td>
+                  <td class="num right" data-label="Sisa">Rp 200.000</td>
+                  <td class="center" data-label="Serapan">90.0%</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos / Program Kerja">[Proker 10 — Dies Natalis SI]</td>
+                  <td class="num right" data-label="Dana Prodi">Rp 3.000.000</td>
+                  <td class="num right" data-label="Terpakai">Rp 2.750.000</td>
+                  <td class="num right" data-label="Sisa">Rp 250.000</td>
+                  <td class="center" data-label="Serapan">91.7%</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td data-label="Total"><strong>Total Dana Prodi</strong></td>
+                  <td class="num right" data-label="Dana Prodi"><strong>Rp 15.000.000</strong></td>
+                  <td class="num right" data-label="Terpakai"><strong>Rp 13.800.000</strong></td>
+                  <td class="num right" data-label="Sisa"><strong>Rp 1.200.000</strong></td>
+                  <td class="center" data-label="Serapan"><strong>92.0%</strong></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Kas Internal -->
+        <div class="finance-pane" id="pane-kas" hidden>
+          <div class="table-wrap">
+            <table class="tbl tbl--responsive">
+              <thead>
+                <tr>
+                  <th>Pos Kas Internal Pengurus</th>
+                  <th>Kategori</th>
+                  <th class="right">Nominal</th>
+                  <th>Keterangan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Pos Kas">Iuran Wajib Pengurus (10 Bulan)</td>
+                  <td data-label="Kategori"><span class="status-text status-text--done">+ Pemasukan</span></td>
+                  <td class="num right" data-label="Nominal">+ Rp 3.800.000</td>
+                  <td data-label="Keterangan">[Rp XX.XXX / bulan × XX pengurus aktif]</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos Kas">Laba Bersih Danus &amp; Merchandise</td>
+                  <td data-label="Kategori"><span class="status-text status-text--done">+ Pemasukan</span></td>
+                  <td class="num right" data-label="Nominal">+ Rp 2.600.000</td>
+                  <td data-label="Keterangan">[Penjualan jaket himpunan, lanyard &amp; bazar]</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos Kas">Kesekretariatan &amp; Administrasi</td>
+                  <td data-label="Kategori"><span class="status-text status-text--out">- Pengeluaran</span></td>
+                  <td class="num right" data-label="Nominal">- Rp 1.450.000</td>
+                  <td data-label="Keterangan">[ATK, cetak surat, stempel, pemeliharaan inventaris]</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos Kas">Subsidi Kegiatan &amp; Delegasi Lomba</td>
+                  <td data-label="Kategori"><span class="status-text status-text--out">- Pengeluaran</span></td>
+                  <td class="num right" data-label="Nominal">- Rp 2.100.000</td>
+                  <td data-label="Keterangan">[Tambahan dana proker non-pagu &amp; bantuan delegasi]</td>
+                </tr>
+                <tr>
+                  <td data-label="Pos Kas">Konsumsi Rapat &amp; Kesejahteraan</td>
+                  <td data-label="Kategori"><span class="status-text status-text--out">- Pengeluaran</span></td>
+                  <td class="num right" data-label="Nominal">- Rp 1.400.000</td>
+                  <td data-label="Keterangan">[Rapat pleno, evaluasi tengah periode, duka/sakit]</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td data-label="Saldo Akhir"><strong>Saldo Akhir Kas Internal</strong></td>
+                  <td class="tbl-empty-cell"></td>
+                  <td class="num right" data-label="Nominal"><strong>Rp 1.450.000</strong></td>
+                  <td data-label="Keterangan"><strong>Diserahkan ke kepengurusan berikutnya</strong></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://docs.google.com/spreadsheets/d/PLACEHOLDER" target="_blank" rel="noopener noreferrer" class="sheet-link reveal">
+        Lihat Buku Kas &amp; Bukti Nota di Google Sheets ↗
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       06 · DINAMIKA KEPENGURUSAN
+       ═══════════════════════════════════════════════ -->
+  <section class="section" id="dinamika">
+    <div class="container">
+      <p class="label reveal">06 · Evaluasi Internal</p>
+      <h2 class="heading reveal">Dinamika Kepengurusan</h2>
+
+      <div class="metric-strip metric-strip--3 reveal">
+        <div class="metric-strip__item">
+          <span class="metric-strip__num">28</span>
+          <span class="metric-strip__label">Pengurus Awal Periode</span>
+        </div>
+        <div class="metric-strip__item">
+          <span class="metric-strip__num metric-strip__num--gold">2</span>
+          <span class="metric-strip__label">Mengundurkan Diri</span>
+        </div>
+        <div class="metric-strip__item">
+          <span class="metric-strip__num metric-strip__num--accent">26</span>
+          <span class="metric-strip__label">Aktif Hingga Akhir (92.9%)</span>
+        </div>
+      </div>
+
+      <p class="section-intro reveal">
+        Selama satu periode berjalan, terdapat dinamika internal berupa pengunduran diri <strong>2 (dua) orang pengurus</strong> secara resmi dan prosedural. Seluruh tugas serta tanggung jawab telah didistribusikan kembali agar roda organisasi tetap berjalan optimal.
+      </p>
+
+      <div class="resign-list">
+        <!-- Mahasiswa 1 -->
+        <div class="resign-item reveal">
+          <div class="resign-item__head">
+            <span class="resign-item__num">01</span>
+            <div>
+              <h3 class="resign-item__name">[Nama Mahasiswa Mengundurkan Diri 1]</h3>
+              <span class="resign-item__role">NIM. [24XXXXXXXX] · Staf Divisi PSDM · Efektif: [Mei 2026]</span>
+            </div>
+          </div>
+          <dl class="resign-item__details">
+            <div>
+              <dt>Alasan Pengunduran Diri</dt>
+              <dd>[Placeholder: Mengajukan pengunduran diri secara resmi dikarenakan fokus mengikuti program magang / MBKM di luar kota sehingga tidak dapat aktif secara penuh dalam kegiatan himpunan.]</dd>
+            </div>
+            <div>
+              <dt>Tindak Lanjut &amp; Pelimpahan Tugas</dt>
+              <dd>[Placeholder: Tugas kepanitiaan dan pendampingan kaderisasi dialihkan kepada Kepala Divisi PSDM serta staf lain tanpa menghambat jadwal proker.]</dd>
             </div>
           </dl>
         </div>
 
-        <div class="recap__divider" aria-hidden="true"></div>
-
-        <!-- Paslon 2 -->
-        <div class="recap__group">
-          <h3 class="recap__title">
-            <span class="recap__n">02</span>
-            <span class="recap__name">
-              <span class="pair-member">Nama Calon Ketua&nbsp;2</span>
-              <span class="pair-member">&amp; Nama Calon Wakil&nbsp;2</span>
-            </span>
-          </h3>
-          <dl class="recap__rows">
-            <div class="recap__row">
-              <dt>Voting SiCyCa (80%)</dt>
-              <dd class="recap__calc">XX.XX% × 0.8</dd>
-              <dd class="recap__val">XX.XX</dd>
+        <!-- Mahasiswa 2 -->
+        <div class="resign-item reveal">
+          <div class="resign-item__head">
+            <span class="resign-item__num">02</span>
+            <div>
+              <h3 class="resign-item__name">[Nama Mahasiswa Mengundurkan Diri 2]</h3>
+              <span class="resign-item__role">NIM. [23XXXXXXXX] · Staf Divisi Kominfo · Efektif: [Agustus 2026]</span>
             </div>
-            <div class="recap__row">
-              <dt>Wawancara (20%)</dt>
-              <dd class="recap__calc">XX.XX × 0.2</dd>
-              <dd class="recap__val">XX.XX</dd>
+          </div>
+          <dl class="resign-item__details">
+            <div>
+              <dt>Alasan Pengunduran Diri</dt>
+              <dd>[Placeholder: Mengajukan pengunduran diri karena beban akademik semester akhir dan persiapan tugas akhir serta pertimbangan kesehatan pribadi.]</dd>
             </div>
-            <div class="recap__row recap__row--total">
-              <dt>Nilai Akhir</dt>
-              <dd class="recap__calc"></dd>
-              <dd class="recap__val recap__val--accent">XX.XX</dd>
+            <div>
+              <dt>Tindak Lanjut &amp; Pelimpahan Tugas</dt>
+              <dd>[Placeholder: Pengelolaan desain konten dan dokumentasi media sosial dialihkan ke tim kreatif Kominfo melalui pembagian ulang jadwal piket publikasi.]</dd>
             </div>
           </dl>
         </div>
+      </div>
+
+      <div class="formula reveal">
+        <span class="formula__eq">Catatan Evaluasi: Pengunduran diri diproses melalui surat resmi, wawancara BPH, dan berita acara serah terima tanggung jawab.</span>
       </div>
     </div>
   </section>
 
 
   <!-- ═══════════════════════════════════════════════
-       PEMENANG
+       07 · CAPAIAN NON-PROKER (PRESTASI ANGGOTA)
        ═══════════════════════════════════════════════ -->
-  <section class="section winner" id="pemenang">
+  <section class="section" id="capaian">
+    <div class="container">
+      <p class="label label--gold reveal">07 · Apresiasi &amp; Prestasi</p>
+      <h2 class="heading reveal">Capaian Non-Proker Anggota HIMA</h2>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter Prestasi Anggota">
+        <button type="button" class="filter-pill is-active" data-award-filter="all">Semua (6)</button>
+        <button type="button" class="filter-pill" data-award-filter="kompetisi">Kompetisi IT</button>
+        <button type="button" class="filter-pill" data-award-filter="riset">Hibah &amp; Riset</button>
+        <button type="button" class="filter-pill" data-award-filter="non-akademik">Kepemimpinan &amp; Non-Akademik</button>
+      </div>
+
+      <div class="awards-list" id="awards-list">
+        <article class="award-row reveal" data-award-cat="kompetisi">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Nasional</span>
+              <span class="award-row__date">Juni 2026</span>
+            </div>
+            <h3 class="award-row__title">Juara 1 Kompetisi UI/UX Design — [Nama Lomba Nasional]</h3>
+            <p class="award-row__winner">Oleh: <strong>[Nama Anggota 1, Anggota 2, Anggota 3]</strong> · Penyelenggara: [Nama Universitas / Instansi]</p>
+          </div>
+        </article>
+
+        <article class="award-row reveal" data-award-cat="riset">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Nasional · Kemdiktisaintek</span>
+              <span class="award-row__date">Juli 2026</span>
+            </div>
+            <h3 class="award-row__title">Lolos Pendanaan PKM-KC / P2MW 2026</h3>
+            <p class="award-row__winner">Oleh: <strong>[Tim Nama Anggota 4 &amp; Rekan]</strong> · Bidang: Inovasi Sistem Informasi &amp; Kewirausahaan Digital</p>
+          </div>
+        </article>
+
+        <article class="award-row reveal" data-award-cat="kompetisi">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Nasional</span>
+              <span class="award-row__date">Agustus 2026</span>
+            </div>
+            <h3 class="award-row__title">Finalis GEMASTIK / Hackathon Pengembangan Perangkat Lunak</h3>
+            <p class="award-row__winner">Oleh: <strong>[Nama Anggota 5 &amp; Tim]</strong> · Kategori: Pengembangan Aplikasi Web &amp; Bisnis TI</p>
+          </div>
+        </article>
+
+        <article class="award-row reveal" data-award-cat="non-akademik">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Regional / Provinsi</span>
+              <span class="award-row__date">September 2026</span>
+            </div>
+            <h3 class="award-row__title">Delegasi Terpilih &amp; Best Speaker Forum Mahasiswa TI</h3>
+            <p class="award-row__winner">Oleh: <strong>[Nama Anggota 6]</strong> · Penyelenggara: [Asosiasi Mahasiswa Sistem Informasi]</p>
+          </div>
+        </article>
+
+        <article class="award-row reveal" data-award-cat="riset">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Internasional</span>
+              <span class="award-row__date">Oktober 2026</span>
+            </div>
+            <h3 class="award-row__title">Best Paper / Presenter Konferensi Mahasiswa Bidang Sistem Informasi</h3>
+            <p class="award-row__winner">Oleh: <strong>[Nama Anggota 7]</strong> · Topik: [Implementasi Tata Kelola Data pada UMKM]</p>
+          </div>
+        </article>
+
+        <article class="award-row reveal" data-award-cat="non-akademik">
+          <div class="award-row__star" aria-hidden="true">✦</div>
+          <div class="award-row__body">
+            <div class="award-row__top">
+              <span class="award-row__level">Universitas</span>
+              <span class="award-row__date">November 2026</span>
+            </div>
+            <h3 class="award-row__title">Mahasiswa Berprestasi (Mawapres) Tingkat Fakultas / Prodi</h3>
+            <p class="award-row__winner">Oleh: <strong>[Nama Anggota 8]</strong> · Juara 1 Kategori Inovasi &amp; Kepemimpinan</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       PENUTUP LPJ
+       ═══════════════════════════════════════════════ -->
+  <section class="section winner" id="penutup">
     <div class="container">
       <div class="winner__star" aria-hidden="true">✦</div>
 
-      <p class="label label--gold reveal">Hasil Akhir</p>
-      <p class="winner__congrats reveal">Selamat Kepada</p>
+      <p class="label label--gold reveal">Penutup</p>
+      <p class="winner__congrats reveal">Terima Kasih</p>
 
       <h2 class="winner__name reveal">
-        <span class="pair-member">Nama Calon Ketua Pemenang</span>
-        <span class="pair-member">&amp; Nama Calon Wakil Pemenang</span>
+        <span class="pair-member">Kabinet POLARIS</span>
+        <span class="pair-member">HIMA S1 Sistem Informasi</span>
       </h2>
 
       <p class="winner__role reveal">
-        Ketua &amp; Wakil Ketua HIMA S1 Sistem Informasi<br>
-        Periode 2027/2028
+        Periode Kepengurusan 2025 / 2026
       </p>
-
-      <div class="winner__score reveal">
-        <span class="winner__score-label">Nilai Akhir</span>
-        <span class="winner__score-num">XX.XX</span>
-      </div>
 
       <p class="winner__closing reveal">
-        Semoga dapat mengemban amanah dengan penuh tanggung jawab
-        dan membawa HIMA S1 Sistem Informasi menuju kejayaan.
+        Demikian Laporan Pertanggungjawaban ini kami susun dengan sebenar-benarnya sebagai bentuk transparansi, evaluasi, dan pertanggungjawaban moral kepada seluruh mahasiswa S1 Sistem Informasi serta Program Studi.
       </p>
+
+      <div class="signoff reveal">
+        <div class="signoff__col">
+          <span class="signoff__role">Ketua HIMA S1 SI</span>
+          <strong class="signoff__name">[Nama Ketua HIMA]</strong>
+          <span class="signoff__nim">NIM. [23XXXXXXXX]</span>
+        </div>
+        <div class="signoff__col">
+          <span class="signoff__role">Sekretaris Umum</span>
+          <strong class="signoff__name">[Nama Sekretaris Umum]</strong>
+          <span class="signoff__nim">NIM. [23XXXXXXXX]</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -328,11 +1095,138 @@
         <img src="assets/logo-polaris.png" alt="Logo Kabinet POLARIS" class="footer__logo footer__logo--polaris">
       </div>
       <p class="footer__text">
-        Komisi Pemilihan Umum · HIMA S1 Sistem Informasi · Kabinet POLARIS
+        Laporan Pertanggungjawaban · HIMA S1 Sistem Informasi · Kabinet POLARIS
       </p>
-      <p class="footer__copy">&copy; 2026 KPU HIMA S1 SI. Seluruh data bersifat resmi dan terverifikasi.</p>
+      <p class="footer__copy">&copy; 2026 HIMA S1 Sistem Informasi. Dokumen LPJ Resmi Periode 2025/2026.</p>
     </div>
   </footer>
+
+
+  <!-- ═══════════════════════════════════════════════
+       MODAL 1: POP-UP SALINAN SK KEPENGURUSAN
+       ═══════════════════════════════════════════════ -->
+  <div class="modal" id="sk-modal" role="dialog" aria-modal="true" aria-labelledby="sk-modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--doc">
+      <div class="modal__header">
+        <div>
+          <span class="modal__kicker">Dokumen Legalitas Resmi</span>
+          <h3 class="modal__title" id="sk-modal-title">Salinan Surat Keputusan (SK) Pengurus</h3>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Tutup pop-up SK">&times;</button>
+      </div>
+
+      <div class="modal__body">
+        <div class="sk-sheet">
+          <div class="sk-sheet__kop">
+            <img src="assets/logo-prodi.png" alt="Logo Fakultas/Prodi" class="sk-sheet__logo">
+            <div class="sk-sheet__kop-text">
+              <p class="sk-sheet__inst">[NAMA UNIVERSITAS / FAKULTAS TEKNOLOGI DAN INFORMATIKA]</p>
+              <p class="sk-sheet__prodi">PROGRAM STUDI S1 SISTEM INFORMASI</p>
+              <p class="sk-sheet__addr">[Alamat Kampus Placeholder · Email: himasi@kampus.ac.id]</p>
+            </div>
+            <img src="assets/logo-hima.png" alt="Logo HIMA" class="sk-sheet__logo">
+          </div>
+
+          <div class="sk-sheet__rule"></div>
+
+          <div class="sk-sheet__heading">
+            <h4>SURAT KEPUTUSAN</h4>
+            <p class="sk-sheet__num">Nomor: [XXX/SK/DEKAN-SI/I/2026]</p>
+            <p class="sk-sheet__about">
+              TENTANG<br>
+              <strong>PENGESAHAN SUSUNAN PENGURUS HIMPUNAN MAHASISWA S1 SISTEM INFORMASI<br>KABINET POLARIS PERIODE 2025 / 2026</strong>
+            </p>
+          </div>
+
+          <div class="sk-sheet__clauses">
+            <div class="sk-clause">
+              <span class="sk-clause__label">Menimbang</span>
+              <span class="sk-clause__colon">:</span>
+              <p>Bahwa demi kelancaran pelaksanaan program kerja dan regenerasi kepemimpinan organisasi kemahasiswaan di lingkungan Program Studi S1 Sistem Informasi, perlu ditetapkan Surat Keputusan Pengurus HIMA S1 SI Periode 2025/2026.</p>
+            </div>
+            <div class="sk-clause">
+              <span class="sk-clause__label">Mengingat</span>
+              <span class="sk-clause__colon">:</span>
+              <p>1. AD/ART Keluarga Mahasiswa dan HIMA S1 Sistem Informasi.<br>2. Berita Acara Hasil Pemilihan Umum KAHIMA S1 Sistem Informasi.</p>
+            </div>
+            <div class="sk-clause">
+              <span class="sk-clause__label">Memutuskan</span>
+              <span class="sk-clause__colon">:</span>
+              <p>Mengesahkan nama-nama yang tercantum pada Lampiran SK ini sebagai Pengurus HIMA S1 Sistem Informasi Kabinet POLARIS Periode 2025/2026 dengan rincian struktur BPH dan 6 Divisi pelaksana.</p>
+            </div>
+          </div>
+
+          <div class="sk-sheet__appendix">
+            <h5>Ringkasan Lampiran SK (Placeholder)</h5>
+            <ul>
+              <li><strong>Ketua HIMA:</strong> [Nama Ketua HIMA] (NIM. [23XXXXXXXX])</li>
+              <li><strong>Wakil Ketua:</strong> [Nama Wakil Ketua] (NIM. [23XXXXXXXX])</li>
+              <li><strong>Sekretaris:</strong> [Nama Sekretaris 1] &amp; [Nama Sekretaris 2]</li>
+              <li><strong>Bendahara:</strong> [Nama Bendahara 1] &amp; [Nama Bendahara 2]</li>
+              <li><strong>Total Personel SK Awal:</strong> 28 Pengurus (6 Divisi)</li>
+            </ul>
+          </div>
+
+          <div class="sk-sheet__sign">
+            <div>
+              <p>Ditetapkan di: [Kota Kampus]</p>
+              <p>Pada tanggal: [XX Januari 2026]</p>
+              <p class="sk-sheet__sign-role">Ketua Program Studi S1 Sistem Informasi,</p>
+              <div class="sk-sheet__stamp">[Tanda Tangan &amp; Stempel Resmi Placeholder]</div>
+              <p class="sk-sheet__sign-name"><strong>[Nama Kaprodi, S.Kom., M.Kom.]</strong></p>
+              <p class="sk-sheet__sign-id">NIDN. [XXXXXXXXXX]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal__footer">
+        <a href="https://drive.google.com/file/d/PLACEHOLDER/view" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+          Unduh PDF Salinan SK ↗
+        </a>
+        <button type="button" class="btn btn--ghost" data-close-modal>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════
+       MODAL 2: LIGHTBOX DOKUMENTASI PROKER
+       ═══════════════════════════════════════════════ -->
+  <div class="modal" id="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--gallery">
+      <div class="modal__header">
+        <div>
+          <span class="modal__kicker" id="doc-modal-meta">Dokumentasi Kegiatan</span>
+          <h3 class="modal__title" id="doc-modal-title">[Judul Proker]</h3>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Tutup galeri dokumentasi">&times;</button>
+      </div>
+
+      <div class="modal__body">
+        <div class="gallery-stage">
+          <div class="gallery-stage__frame" id="doc-stage-frame">
+            <span class="gallery-stage__badge" id="doc-stage-badge">FOTO 01 / 03</span>
+            <p class="gallery-stage__placeholder" id="doc-stage-placeholder">[Placeholder Foto Dokumentasi]</p>
+            <span class="gallery-stage__hint">Ganti dengan tag &lt;img&gt; foto asli kegiatan saat finalisasi data.</span>
+          </div>
+          <p class="gallery-stage__caption" id="doc-stage-caption">Keterangan foto dokumentasi.</p>
+        </div>
+
+        <div class="gallery-controls">
+          <button type="button" class="btn btn--ghost" id="doc-prev">← Sebelumnya</button>
+          <span class="gallery-controls__count" id="doc-count">1 / 3</span>
+          <button type="button" class="btn btn--ghost" id="doc-next">Berikutnya →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Chart hover tooltip -->
+  <div class="chart-tooltip" id="chart-tooltip" role="status" hidden></div>
 
   <script src="script.js"></script>
 </body>
